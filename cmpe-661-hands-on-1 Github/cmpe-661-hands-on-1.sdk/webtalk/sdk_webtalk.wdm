@@ -1,0 +1,84 @@
+version = "1.0";
+clients =
+(
+	{ client_name = "project"; 
+		rules = (
+			{
+				context="software_version_and_target_device";
+				xml_map="software_version_and_target_device";
+				html_map="software_version_and_target_device";
+				html_format="UserEnvStyle";
+			},
+			{
+				context="user_environment";
+				xml_map="user_environment";
+				html_map="user_environment";
+				html_format="UserEnvStyle";
+			}
+		);
+     },
+	{ client_name = "sdk"; 
+		rules = (
+			{
+				context="sdk\\\\hardware/1769657091289";
+				xml_map="sdk\\\\hardware/1769657091289";
+				html_map="sdk\\\\hardware/1769657091289";
+				html_format="UnisimStatsStyle";
+			},
+			{
+				context="sdk\\\\bsp/1769673541731";
+				xml_map="sdk\\\\bsp/1769673541731";
+				html_map="sdk\\\\bsp/1769673541731";
+				html_format="UnisimStatsStyle";
+			},
+			{
+				context="sdk\\\\application/1769673544864";
+				xml_map="sdk\\\\application/1769673544864";
+				html_map="sdk\\\\application/1769673544864";
+				html_format="UnisimStatsStyle";
+			},
+			{
+				context="sdk\\\\bsp/1769675000800";
+				xml_map="sdk\\\\bsp/1769675000800";
+				html_map="sdk\\\\bsp/1769675000800";
+				html_format="UnisimStatsStyle";
+			},
+			{
+				context="sdk\\\\application/1769675002303";
+				xml_map="sdk\\\\application/1769675002303";
+				html_map="sdk\\\\application/1769675002303";
+				html_format="UnisimStatsStyle";
+			},
+			{
+				context="sdk\\\\bsp/1769675378282";
+				xml_map="sdk\\\\bsp/1769675378282";
+				html_map="sdk\\\\bsp/1769675378282";
+				html_format="UnisimStatsStyle";
+			},
+			{
+				context="sdk\\\\application/1769675379710";
+				xml_map="sdk\\\\application/1769675379710";
+				html_map="sdk\\\\application/1769675379710";
+				html_format="UnisimStatsStyle";
+			},
+			{
+				context="sdk\\\\bsp/1769677427379";
+				xml_map="sdk\\\\bsp/1769677427379";
+				html_map="sdk\\\\bsp/1769677427379";
+				html_format="UnisimStatsStyle";
+			},
+			{
+				context="sdk\\\\application/1769677428867";
+				xml_map="sdk\\\\application/1769677428867";
+				html_map="sdk\\\\application/1769677428867";
+				html_format="UnisimStatsStyle";
+			},
+			{
+				context="sdk\\\\bsp/1769711549027";
+				xml_map="sdk\\\\bsp/1769711549027";
+				html_map="sdk\\\\bsp/1769711549027";
+				html_format="UnisimStatsStyle";
+			}
+		);
+     }
+);

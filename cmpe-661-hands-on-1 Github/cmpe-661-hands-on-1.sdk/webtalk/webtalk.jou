@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Webtalk v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# 
+# Start of session at: Thu Jan 29 13:32:31 2026
+# Process ID: 4816
+# Current directory: C:/School/CMPE-661/cmpe-661-hands-on-1/cmpe-661-hands-on-1.sdk/webtalk
+# Command line: wbtcv.exe -mode batch -source sdk_webtalk.tcl
+# Log file: C:/School/CMPE-661/cmpe-661-hands-on-1/cmpe-661-hands-on-1.sdk/webtalk/webtalk.log
+# Journal file: C:/School/CMPE-661/cmpe-661-hands-on-1/cmpe-661-hands-on-1.sdk/webtalk\webtalk.jou
+#-----------------------------------------------------------
+source sdk_webtalk.tcl
